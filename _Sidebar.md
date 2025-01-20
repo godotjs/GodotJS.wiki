@@ -17,6 +17,9 @@
 
 * Advanced
   * [Available JS Runtimes](Available-JS-Runtimes)
+    * [V8](Available-JS-Runtimes#v8)
+    * [QuickJS](Available-JS-Runtimes#quickjs)
+    * [Web](Available-JS-Runtimes#web)
   * [Dependencies](Dependencies)
   * [Compiler Options](Compiler-Options)
   * [Godot Unit Testing](Godot-Unit-Testing)
