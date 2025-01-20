@@ -135,7 +135,7 @@ git clone https://github.com/ialex32x/GodotJS.git
 
 ```sh
 # download the archive of prebuilt v8 
-curl https://github.com/ialex32x/GodotJS-Dependencies/releases/download/v8_r11/v8_r11.zip --output your/download/path/v8.zip
+curl https://github.com/ialex32x/GodotJS-Dependencies/releases/download/v8_r12/v8_r12.zip --output your/download/path/v8.zip
 
 # extract the zip file into your `GodotJS` directory, 
 # NOTE: no white space after the switch `-o`
