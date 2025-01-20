@@ -5,7 +5,15 @@ A javascript class can extend a Godot Object class:
 
 ```ts
 import { Node, Signal0, Callable } from "godot";
-import { signal, seconds } from "godot.annotations";
+import { signal } from "godot.annotations";
+
+function seconds(secs: number) {
+    return new Promise(function (resolve) {
+        setTimeout(function () {
+            resolve(undefined);
+        }, secs * 1000);
+    });
+}
 
 export default class MyJSNode extends Node {
     @signal()
