@@ -1,7 +1,14 @@
 
 # V8
 
-## Build V8 (static,monolithic) from source
+`v8` is used as the default JavaScript runtime. 
+
+## Build V8 from Source (Optional)
+
+> [!NOTE]
+> See [Setup V8 in GodotJS](#setup-v8-in-godotjs) if a prebuilt version of v8 from [GodotJS-Dependencies](https://github.com/ialex32x/GodotJS-Dependencies/releases) is used.
+
+Building *V8* from source is needed if you do not want to use the prebuilt version from [GodotJS-Dependencies](https://github.com/ialex32x/GodotJS-Dependencies/releases). Follow the steps below:
 
 **STEP 1**  
 Download `depot_tools` from https://storage.googleapis.com/chrome-infra/depot_tools.zip if using `Windows`, and extract it to a path you want. 
@@ -114,9 +121,81 @@ v8_enable_sandbox = false
 use_rtti = true
 ```
 
+## Setup V8 in GodotJS
+Follow the instructions below to set it up:
+
+**STEP 1:** Download or clone the repo into the `modules` directory of your Godot engine source:
+
+```sh
+cd YourGodotEngineSource/modules
+git clone https://github.com/ialex32x/GodotJS.git
+```
+
+**STEP 2:** Put `v8` headers and libraries into `GodotJS`, or directly download the prebuilt `v8` from [GodotJS-Dependencies](https://github.com/ialex32x/GodotJS-Dependencies/releases):
+
+```sh
+# download the archive of prebuilt v8 
+curl https://github.com/ialex32x/GodotJS-Dependencies/releases/download/v8_r11/v8_r11.zip --output your/download/path/v8.zip
+
+# extract the zip file into your `GodotJS` directory, 
+# NOTE: no white space after the switch `-o`
+7z x -o"YourGodotEngineSource/modules/GodotJS" your/download/path/v8.zip 
+```
+
+> [!NOTE]
+> Don't forget to put the headers/libraries of `v8` into the same directory structure used in prebuilt `v8` if you decide to compile it by yourself.
+
+The module directroy structure looks like this:
+```
+┗━ godot
+    ┗━ modules
+        ┣━ ...
+        ┣━ gltf
+        ┣━ GodotJS
+        ┃    ┣━ bridge-quickjs
+        ┃    ┣━ bridge-v8
+        ┃    ┣━ ...
+        ┃    ┣━ lws
+        ┃    ┗━ v8
+        ┃        ┣━ include
+        ┃        ┣━ linux.x86_64.release
+        ┃        ┣━ macos.arm64.release
+        ┃        ┣━ windows_x86_64_release
+        ┃        ┗━ ...
+        ┣━ gridmap
+        ┣━ ...
+```
+
+The currently used version of `v8` is `12.4.254.21`.
+
+**STEP 3:** Compile and launch `Godot Editor`. Then, you can create a Godot project in TypeScript/JavaScript:
+* [Scripting-Create-a-TypeScript-Project-from-Scratch](Scripting-Create-a-TypeScript-Project-from-Scratch)
+* [Scripting-Create-a-JavaScript-Project-from-Scratch](Scripting-Create-a-JavaScript-Project-from-Scratch)
+
+> [!NOTE]
+> Since the prebuilt `v8` library is built with the `windows-latest` github runner which uses VS2022, encountering `Unresolved external symbol` errors during linkage with `v8_monolith.lib` or `libucrt.lib` may be addressed by updating to the latest version of the `MSVC v143` toolchain, `Windows Universal CRT SDK` and `Visual Studio 2022` itself. See [GodotJS-Dependencies README](https://github.com/ialex32x/GodotJS-Dependencies) for the version of MSVC C++ Compiler used in different prebuilt library packages.
+
+A prebuilt version of `Godot Editor` can be downloaded from [GodotJS-Build](https://github.com/ialex32x/GodotJS-Build/releases).  
+**Because the GodotJS-Build workflow is currently run manually, it may not be built from the latest commit of `GodotJS`.**
+
 # QuickJS
 
+To enable `QuickJS`, please run *scons* with the parameter `use_quickjs=yes`, or `use_quickjs_ng=yes` if [quickjs-ng](https://github.com/quickjs-ng/quickjs) is preferred.
+
+> [!NOTE]
+> `QuickJS` is also available for WebBuild. 
+
+```sh
+# An example on Windows:
+scons vsproj=yes dev_build=yes p=windows use_quickjs_ng=yes 
+```
+
 # Web
+
+It's enabled by default for WebBuild.
+
+> [!NOTE]
+> Be cautious about the JS compatibility issues between different web browsers.
 
 ![web_build.png](assets/web_build.png)
 
