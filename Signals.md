@@ -1,11 +1,9 @@
 
-# Signals
-
 Leveraging TypeScript's strong type checking, when you connect an incorrect callable object to a signal, the code editor will directly prompt you about the error.
 
 ![strongly_typed](./assets/strongly_typed_01.png)
 
-## Callable
+# Callable
 
 `Callable.create` returns a `Callable` object.  
 
@@ -35,7 +33,7 @@ class MyClass extends Node {
 > `Callable` does not hold a strong reference on `this` which given as the first parameter. It becomes invalid after the corresponding javascript object is garbage collected.  
 > **HOWEVER**, it may cause object leaks if `this` is captured in a lambda function. So avoid coding in this way `Callable.create(this, () => this.xxx())`.
 
-## Await a Signal
+# Await a Signal
 
 `Signal` can be awaitable in javascript by calling `as_promise()`:
 

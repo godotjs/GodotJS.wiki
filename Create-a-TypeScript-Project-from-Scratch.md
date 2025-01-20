@@ -1,5 +1,8 @@
 
 # Build *GodotJS*
+
+See [Building from Source](Building-from-Source).
+
 By default, *GodotJS* uses TypeScript as the prefered script language. `use_typescript=yes` can be omitted when building from source.
 
 # Install Preset Files

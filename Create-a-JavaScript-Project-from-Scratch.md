@@ -1,6 +1,9 @@
 
 # Build *GodotJS*
-The build option `use_typescript=no` is needed to let *GodotJS* know JavaScript is the prefered script language you want to use.
+
+See [Building from Source](Building-from-Source).
+
+The additional build option `use_typescript=no` is needed to let *GodotJS* know JavaScript is the prefered script language you want to use. 
 
 # Install preset files
 After creating an empty godot project, it's strongly recommended to install GodotJS presets before any others `Project > Tools > GodotJS > Install Preset files`.

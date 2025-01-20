@@ -37,7 +37,7 @@ Open `devtools://devtools/bundled/inspector.html?experiments=true&v8only=true&ws
 
 ![20240319122550.png](assets/20240319122550.png)
 
-# Troubleshoot
+# Troubleshooting
 
 Q: The debugger is connected successfully, but why no breakpoints can hit (or the devtools reports that a source can not be located)?  
 A: The debugger is resolving the source from a wrong place. Please update the value of `sourceRoot` in your `tsconfig.json` to an appropriate path (can be a relative path).

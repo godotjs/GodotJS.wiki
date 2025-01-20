@@ -1,6 +1,4 @@
 
-# Bindings of Godot Type
-
 All godot types (Object & Primitive) are defined in the built-in module `godot` in javascript. Most of them are lazily loaded until actually used in scripts.
 
 # Godot Object Types

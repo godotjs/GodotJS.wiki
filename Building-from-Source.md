@@ -169,8 +169,8 @@ The module directroy structure looks like this:
 The currently used version of `v8` is `12.4.254.21`.
 
 **STEP 3:** Compile and launch `Godot Editor`. Then, you can create a Godot project in TypeScript/JavaScript:
-* [Scripting-Create-a-TypeScript-Project-from-Scratch](Scripting-Create-a-TypeScript-Project-from-Scratch)
-* [Scripting-Create-a-JavaScript-Project-from-Scratch](Scripting-Create-a-JavaScript-Project-from-Scratch)
+* [Create-a-TypeScript-Project-from-Scratch](Create-a-TypeScript-Project-from-Scratch)
+* [Create-a-JavaScript-Project-from-Scratch](Create-a-JavaScript-Project-from-Scratch)
 
 > [!NOTE]
 > Since the prebuilt `v8` library is built with the `windows-latest` github runner which uses VS2022, encountering `Unresolved external symbol` errors during linkage with `v8_monolith.lib` or `libucrt.lib` may be addressed by updating to the latest version of the `MSVC v143` toolchain, `Windows Universal CRT SDK` and `Visual Studio 2022` itself. See [GodotJS-Dependencies README](https://github.com/ialex32x/GodotJS-Dependencies) for the version of MSVC C++ Compiler used in different prebuilt library packages.

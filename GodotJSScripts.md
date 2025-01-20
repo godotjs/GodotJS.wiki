@@ -1,5 +1,4 @@
 
-# GodotJS Scripts
 A javascript class can extend a Godot Object class:
 
 > This example is written in TypeScript.
@@ -64,7 +63,7 @@ Compile the typescript source into javascript, and attach the compiled script to
 
 ![attach a script](assets/attach_script.png)
 
-## About using code from npm packages
+# About using code from npm packages
 
 Currently, `GodotJS` doesn't provide sufficient support for using code from npm packages. Because many factors are involved in it, such as:
 * Scripts depend on functionalities of node.js which is not supported
@@ -76,7 +75,7 @@ If a npm package just works, there is no guarantee that it does also work after 
 > [!NOTE]
 > See [read_xlsx.ts](https://github.com/ialex32x/GodotJSExample/blob/main/tests/read_xlsx.ts) about using a npm package.
 
-## Exported Properties
+# Exported Properties
 In `GodotJS`, class member properties/variables can be exported. This means their value gets saved along with the resource (such as the scene) they're attached to. They will also be available for editing in the property editor. Exporting is done by using the `@export_` annotation.
 
 ```ts
@@ -97,7 +96,7 @@ The retrieval of default value is implemented through `Class Default Object (CDO
 > [!NOTE] 
 > Be cautious when coding within `constructor`, as it is probably called for initializing `CDO`.
 
-### Basic Use
+## Basic Use
 
 ```ts 
 @export_(Variant.Type.TYPE_STRING)
@@ -113,7 +112,7 @@ If there's no default value, `default value` of the give type will be used (`0` 
 age: number;
 ```
 
-### Exported Enum Properties
+## Exported Enum Properties
 Enum value properties can be exported with the built-in support in the property editor.
 
 > [!NOTE]
@@ -128,10 +127,10 @@ The value can be easily chosen from a dropdown list in the editor.
 
 ![enum_prop](assets/export_enum_inspector.png)
 
-### Grouping Exports
+## Grouping Exports
 NOT IMPLEMENTED FOR NOW
 
-## Icon annotation
+# Icon annotation
 
 An icon can be used as node icon in the editor scene hierarchy with the annotation `@icon`.
 
@@ -143,7 +142,7 @@ export default class MySprite extends Sprite2D {
 
 ![icon](assets/script_icon_annotation.png)
 
-## Cyclic imports
+# Cyclic imports
 Cyclic imports are allowed in `GodotJS` with some limits.
 
 ```ts
@@ -183,11 +182,11 @@ export class CyclicClass2 {
 }
 ```
 
-## Reloading
+# Reloading
 WRITE SOMETHING HERE
 
 
-## Use External Editor
+# Use External Editor
 It's recommended to use external editor to write typescripts. Change the settings in `Editor > Edtior Settings > Text Editor > Use External Editor`, and replace the `Exec Path` with the code editor installed locally:
 
 ![use_external_editor](assets/use_external_editor.png)

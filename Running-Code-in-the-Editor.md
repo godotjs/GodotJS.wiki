@@ -1,5 +1,5 @@
 
-## Running code in the editor
+# Running code in the editor
 
 > [!NOTE] 
 > Read [Godot Docs](https://docs.godotengine.org/en/stable/tutorials/plugins/running_code_in_the_editor.html#what-is-tool) for more details about `@tool`.
@@ -69,7 +69,7 @@ By attaching this script on a `Sprite2D` node and setting `_speed` as `0`, a war
 ![show warnings on node](assets/update_configuration_warnings.png)
 
 
-## Running one-off scripts using EditorScript
+# Running one-off scripts using EditorScript
 Sometimes, you need to run code just one time to automate a certain task that is not available in the editor out of the box. Some examples might be:
 
 - Use as a playground for `GodotJS` scripting without having to run a project. print() output is displayed in the editor Output panel.
@@ -96,7 +96,7 @@ This `_run()` method is executed when you use `File > Run` or the keyboard short
 
 ![run_editor_script.png](assets/run_editor_script.png)
 
-## Running batch scripts using editor parameters
+# Running batch scripts using editor parameters
 Scripts can also be executed from command line arguments, making them very suitable for batch processing tasks, such as generating config files, converting formats, and so on.
 
 ```sh
