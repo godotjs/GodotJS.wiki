@@ -66,7 +66,7 @@ export default class MyEditorSprite extends Sprite2D {
 
 By attaching this script on a `Sprite2D` node and setting `_speed` as `0`, a warning message will be listed on `Scene` panel if `_speed` is too small.
 
-![show warnings on node](./assets/update_configuration_warnings.png)
+![show warnings on node](assets/update_configuration_warnings.png)
 
 
 ## Running one-off scripts using EditorScript
@@ -94,7 +94,7 @@ export default class MyEditorScript1 extends EditorScript {
 
 This `_run()` method is executed when you use `File > Run` or the keyboard shortcut `Ctrl + Shift + X` while the `EditorScript` is the currently open script in the script editor. This keyboard shortcut is only effective when currently focused on the script editor.
 
-![run_editor_script.png](./assets/run_editor_script.png)
+![run_editor_script.png](assets/run_editor_script.png)
 
 ## Running batch scripts using editor parameters
 Scripts can also be executed from command line arguments, making them very suitable for batch processing tasks, such as generating config files, converting formats, and so on.

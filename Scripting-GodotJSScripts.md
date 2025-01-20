@@ -62,7 +62,7 @@ let node = new MyExampleNode();
 
 Compile the typescript source into javascript, and attach the compiled script to a Node:
 
-![attach a script](./assets/attach_script.png)
+![attach a script](assets/attach_script.png)
 
 ## About using code from npm packages
 
@@ -126,7 +126,7 @@ color: MyColor = MyColor.White;
 
 The value can be easily chosen from a dropdown list in the editor.  
 
-![enum_prop](./assets/export_enum_inspector.png)
+![enum_prop](assets/export_enum_inspector.png)
 
 ### Grouping Exports
 NOT IMPLEMENTED FOR NOW
@@ -141,7 +141,7 @@ export default class MySprite extends Sprite2D {
 }
 ```
 
-![icon](./assets/script_icon_annotation.png)
+![icon](assets/script_icon_annotation.png)
 
 ## Cyclic imports
 Cyclic imports are allowed in `GodotJS` with some limits.
@@ -190,6 +190,6 @@ WRITE SOMETHING HERE
 ## Use External Editor
 It's recommended to use external editor to write typescripts. Change the settings in `Editor > Edtior Settings > Text Editor > Use External Editor`, and replace the `Exec Path` with the code editor installed locally:
 
-![use_external_editor](./assets/use_external_editor.png)
+![use_external_editor](assets/use_external_editor.png)
 
 

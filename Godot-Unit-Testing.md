@@ -1,6 +1,4 @@
 
-# Unit Testing 
-
 ```sh
 # An example on Windows:
 scons tests=yes vsproj=yes dev_build=yes p=windows 

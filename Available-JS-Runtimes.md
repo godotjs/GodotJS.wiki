@@ -1,5 +1,7 @@
 
-# Build V8 (static,monolithic) from source
+# V8
+
+## Build V8 (static,monolithic) from source
 
 **STEP 1**  
 Download `depot_tools` from https://storage.googleapis.com/chrome-infra/depot_tools.zip if using `Windows`, and extract it to a path you want. 
@@ -64,7 +66,7 @@ Build:
 ninja -C ./out.gn/x64.release v8_monolith
 ```
 
-## Options Currently Used for Building V8
+### Options Currently Used for Building V8
 
 Windows x64
 ```toml
@@ -111,4 +113,10 @@ v8_symbol_level = 0                 # smaller lib
 v8_enable_sandbox = false 
 use_rtti = true
 ```
+
+# QuickJS
+
+# Web
+
+![web_build.png](assets/web_build.png)
 

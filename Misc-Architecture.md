@@ -1,6 +1,4 @@
 
-## Architecture
-
 ```mermaid
 flowchart LR
 

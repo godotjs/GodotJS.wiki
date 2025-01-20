@@ -1,6 +1,4 @@
 
-# Debugger
-
 A debugger bridge is implemented is *GodotJS* which supports v8 inspector protocol. `Chrome devtools` and `VSCode` are both supported to debug your JS/TS code.
 
 > [!NOTE] 
@@ -9,7 +7,7 @@ A debugger bridge is implemented is *GodotJS* which supports v8 inspector protoc
 > `Project Settings > GodotJS > Debugger > Runtime Port` for `Runtime` environment.
 > Check `Advanced Settings` if they are not listed in `Project Settings`.
 
-## VSCode
+# VSCode
 
 Add the following configuration into `launch.json`:
 
@@ -31,15 +29,15 @@ Add the following configuration into `launch.json`:
 
 Then, press `Start debugging (F5)` on the `Run and Debug` panel after your app launched. 
 
-![vscode_debug](./assets/vscode_debugger.png)
+![vscode_debug](assets/vscode_debugger.png)
 
-## Chrome devtools
+# Chrome devtools
 
 Open `devtools://devtools/bundled/inspector.html?experiments=true&v8only=true&ws=127.0.0.1:9229/1` in `Chrome` to start debugging the sources.
 
-![20240319122550.png](./assets/20240319122550.png)
+![20240319122550.png](assets/20240319122550.png)
 
-## Troubleshoot
+# Troubleshoot
 
 Q: The debugger is connected successfully, but why no breakpoints can hit (or the devtools reports that a source can not be located)?  
 A: The debugger is resolving the source from a wrong place. Please update the value of `sourceRoot` in your `tsconfig.json` to an appropriate path (can be a relative path).

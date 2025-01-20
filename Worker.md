@@ -1,12 +1,10 @@
 
-# Worker
-
-## Limitations (Currently): 
+*Worker* is currently supported as an experimental feature with limitations:
 * Can not use script classes (GodotJSScript) in workers 
 * `transferable objects` are not supported
-* `onerror` event is not implemented
+* `onerror` and `onready` events are not implemented yet
 
-## A Simple Example
+# A Simple Example
 
 ```ts
 // tests/master.ts
