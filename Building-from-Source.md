@@ -178,6 +178,18 @@ The currently used version of `v8` is `12.4.254.21`.
 A prebuilt version of `Godot Editor` can be downloaded from [GodotJS-Build](https://github.com/ialex32x/GodotJS-Build/releases).  
 **Because the GodotJS-Build workflow is currently run manually, it may not be built from the latest commit of `GodotJS`.**
 
+# JavaScriptCore
+
+To enable `JavaScriptCore`, please run *scons* with the parameter `use_jsc=yes`.
+
+> [!NOTE]
+> `JavaScriptCore` is only available on macOS/iOS since the system bundled `JavaScriptCore.framework` is used. 
+
+```sh
+# An example on macOS:
+scons compiledb=yes dev_build=yes use_jsc=yes 
+```
+
 # QuickJS
 
 To enable `QuickJS`, please run *scons* with the parameter `use_quickjs=yes`, or `use_quickjs_ng=yes` if [quickjs-ng](https://github.com/quickjs-ng/quickjs) is preferred.
