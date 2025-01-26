@@ -1,5 +1,6 @@
 * [Building from Source](Building-from-Source)
   * [V8](Building-from-Source#v8)
+  * [JavaScriptCore](Building-from-Source#javascriptcore)
   * [QuickJS](Building-from-Source#quickjs)
   * [Web](Building-from-Source#web)
 
