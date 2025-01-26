@@ -37,6 +37,17 @@ Open `devtools://devtools/bundled/inspector.html?experiments=true&v8only=true&ws
 
 ![20240319122550.png](assets/20240319122550.png)
 
+# Safari
+
+Enable `Show features for web developers` in settings: 
+![safari_settings_enable_dev](assets/safari_settings_enable_dev.png)
+
+Select the session from menu: 
+![safari_inspector_select](assets/safari_inspector_select.png)
+
+A web inspector window will be open if successfully: 
+![safari_web_inspector](assets/safari_web_inspector.png)
+
 # Troubleshooting
 
 Q: The debugger is connected successfully, but why no breakpoints can hit (or the devtools reports that a source can not be located)?  
