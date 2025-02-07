@@ -24,6 +24,7 @@
 * Advanced
   * [Dependencies](Dependencies)
   * [Compiler Options](Compiler-Options)
+  * [GodotJS Debugging](GodotJS-Debugging)
   * [Godot Unit Testing](Godot-Unit-Testing)
 
 * Misc
