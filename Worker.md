@@ -14,8 +14,9 @@
 // tests/master.ts
 // ...
 import { Object, Node } from "godot";
+import { JSWorker } from "godot.worker";
 
-let worker = new Worker("tests/worker");
+let worker = new JSWorker("tests/worker");
 worker.onmessage = function (m: any) {
     console.log("master: get message", m);
 }
@@ -30,19 +31,21 @@ worker.postMessage("hello");
 ```ts
 // tests/worker.ts
 import { PackedScene, ResourceLoader } from "godot";
+import { JSWorkerParent } from "godot.worker";
 
-onmessage = function (m: any) {
-    console.log("worker: get message", m);
-    postMessage("worker result");
+if (typeof JSWorkerParent !== "undefined") {
+    JSWorkerParent.onmessage = function (m: any) {
+        console.log("worker: get message", m);
+        JSWorkerParent.postMessage("worker result");
 
-    // [EXPERIMENTAL] instantiate a PackedScene in worker thread and transfer it back to master thread
-    let asset = <PackedScene>ResourceLoader.load("res://background.tscn");
-    let obj = asset.instantiate();
-    console.log("[worker] transfering object:", obj);
-    transfer(obj);
+        // [EXPERIMENTAL] instantiate a PackedScene in worker thread and transfer it back to master thread
+        let asset = <PackedScene>ResourceLoader.load("res://background.tscn");
+        let obj = asset.instantiate();
+        console.log("[worker] transfering object:", obj);
+        JSWorkerParent.transfer(obj);
 
-    // worker can terminate itself by calling `close()`
-    // close();
+        // worker can terminate itself by calling `close()`
+        // close();
+    }
 }
-
 ```
