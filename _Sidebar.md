@@ -15,6 +15,7 @@
 * Utilities
   * [REPL](REPL)
   * [SourceMap](SourceMap)
+  * [Statistics](Statistics)
   * [Debugger](Debugger)
   * [Script Unit Testing](Script-Unit-Testing)
 
