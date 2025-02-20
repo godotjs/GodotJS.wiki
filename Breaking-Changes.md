@@ -1,3 +1,7 @@
+# v1.0.0
+
+* `Worker` (in global context) is now moved into the module `godot.worker`, and renamed to `JSWorker`
+
 # v0.9.8 (1.0.0-pre)
 
 > [!NOTE]
