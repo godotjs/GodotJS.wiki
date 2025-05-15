@@ -63,4 +63,4 @@ class ExampleClass extends Node {
 ```
 
 > [!WARNING]
-> You must `declare` signal properties. This creates an "ambient" declaration, which is a way of telling TypeScript that the property exists but not to generate any code to define it. Instead `@signal` automatically generates an accessor on your behalf. If you omit `declare` TypeScript creates an "own property" on instances with an `undefined` value, and this blocks access to generated accessor method (on the instance's prototype).
+> You must `declare` signal properties. This creates an "ambient" declaration, which is a way of telling TypeScript that the property exists but not to generate any code to define it. Instead `@signal` automatically generates an accessor on your behalf. If you omit `declare`, the TypeScript compiler creates an "own property" on instances with an `undefined` value, which blocks access to the GodotJS' generated accessor method (which exists on the instance's prototype).
